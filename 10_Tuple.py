@@ -16,3 +16,9 @@ print(buah[2])
 buah = ("Apel", "Jeruk", "Mangga")
 
 print(len(buah))
+
+#Menggunakan Perulangan pada Tuple
+buah = ("Apel", "Jeruk", "Mangga")
+
+for item in buah:
+    print(item)
