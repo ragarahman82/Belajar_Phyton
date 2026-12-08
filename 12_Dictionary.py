@@ -57,3 +57,13 @@ mahasiswa = {
 print(mahasiswa.keys())
 print(mahasiswa.values())
 print(mahasiswa.items())
+
+# Menggunakan Dictionary dengan Perulangan
+mahasiswa = {
+    "nama": "Raga",
+    "umur": 20,
+    "jurusan": "Informatika"
+}
+
+for key, value in mahasiswa.items():
+    print(key, ":", value)
